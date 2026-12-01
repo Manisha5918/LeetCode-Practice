@@ -65,6 +65,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0415-add-strings) |
 | [0844-backspace-string-compare](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0867-transpose-matrix) |
@@ -87,6 +88,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0171-excel-sheet-column-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0326-power-of-three) |
@@ -453,4 +455,8 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0005-longest-palindromic-substring) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
