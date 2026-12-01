@@ -88,6 +88,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0231-power-of-two](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0415-add-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1137-n-th-tribonacci-number) |
@@ -352,6 +353,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0206-reverse-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0326-power-of-three) |
 ## Database
 |  |
 | ------- |
