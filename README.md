@@ -85,6 +85,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0171-excel-sheet-column-number) |
+| [0231-power-of-two](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0367-valid-perfect-square) |
@@ -239,6 +240,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0090-subsets-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0461-hamming-distance) |
@@ -348,6 +350,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0025-reverse-nodes-in-k-group](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0025-reverse-nodes-in-k-group) |
 | [0203-remove-linked-list-elements](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0234-palindrome-linked-list) |
 ## Database
 |  |
