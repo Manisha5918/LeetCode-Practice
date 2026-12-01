@@ -94,6 +94,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0326-power-of-three](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0415-add-strings) |
+| [0507-perfect-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0507-perfect-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1137-n-th-tribonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [3099-harshad-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/3099-harshad-number) |
