@@ -62,6 +62,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2079-watering-plants](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2079-watering-plants) |
 | [2105-watering-plants-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2105-watering-plants-ii) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Simulation
 |  |
 | ------- |
@@ -127,6 +128,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [1189-maximum-number-of-balloons](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1189-maximum-number-of-balloons) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2103-rings-and-rods](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2103-rings-and-rods) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -158,6 +160,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0950-reveal-cards-in-increasing-order](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1051-height-checker) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Counting
 |  |
 | ------- |
@@ -199,6 +202,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [1768-merge-strings-alternately](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2103-rings-and-rods](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2103-rings-and-rods) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2390-removing-stars-from-a-string](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2390-removing-stars-from-a-string) |
 | [2938-separate-black-and-white-balls](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2938-separate-black-and-white-balls) |
 ## Heap (Priority Queue)
