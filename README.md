@@ -47,6 +47,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0561-array-partition](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0881-boats-to-save-people) |
@@ -252,6 +253,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0268-missing-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0367-valid-perfect-square) |
+| [0704-binary-search](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0704-binary-search) |
 | [1539-kth-missing-positive-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1539-kth-missing-positive-number) |
 ## Bit Manipulation
 |  |
