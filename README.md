@@ -42,6 +42,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0228-summary-ranges](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0455-assign-cookies) |
@@ -236,6 +237,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0234-palindrome-linked-list) |
+| [0287-find-the-duplicate-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0455-assign-cookies) |
@@ -258,6 +260,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0704-binary-search) |
@@ -271,6 +274,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0191-number-of-1-bits](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0461-hamming-distance) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
@@ -474,6 +478,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 ## Manacher
 |  |
 | ------- |
@@ -501,4 +506,8 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
