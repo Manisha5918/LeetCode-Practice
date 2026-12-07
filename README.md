@@ -394,6 +394,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0102-binary-tree-level-order-traversal) |
@@ -409,6 +410,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -422,6 +424,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0102-binary-tree-level-order-traversal) |
@@ -468,6 +471,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0098-validate-binary-search-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1382-balance-a-binary-search-tree) |
 ## Bucket Sort
 |  |
