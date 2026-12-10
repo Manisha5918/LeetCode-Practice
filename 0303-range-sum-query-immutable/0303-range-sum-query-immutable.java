@@ -1,12 +1,15 @@
 class NumArray {
-    public int[] prefixSum;
+    private int[] arr;
+
     public NumArray(int[] nums) {
-        prefixSum = new int[nums.length + 1];
-        for (int i = 0; i < nums.length; i++) {
-            prefixSum[i + 1] = prefixSum[i] + nums[i];
-        }
+        arr = nums;
     }
+
     public int sumRange(int left, int right) {
-        return prefixSum[right + 1] - prefixSum[left];
+        int sum = 0;
+        for (int i = left; i <= right; i++) {
+            sum += arr[i];
+        }
+        return sum;
     }
 }
