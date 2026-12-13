@@ -90,6 +90,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0007-reverse-integer](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0013-roman-to-integer) |
+| [0062-unique-paths](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0070-climbing-stairs) |
@@ -300,6 +301,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0042-trapping-rain-water](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -543,4 +545,8 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0300-longest-increasing-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
