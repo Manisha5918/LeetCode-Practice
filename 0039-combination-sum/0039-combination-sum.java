@@ -6,11 +6,9 @@ class Solution {
         List<Integer> combo=new ArrayList<>();
 
         recur(0,result,combo,target,candidates);
-        return result;
-        
+        return result;    
     }
 
-    
     public void recur(int i,List<List<Integer>> result, List<Integer> combo,int target,int[] candidates){
         if(target==0){
             result.add(new ArrayList<>(combo));
