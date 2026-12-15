@@ -46,6 +46,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0300-longest-increasing-subsequence](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
+| [0416-partition-equal-subset-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0455-assign-cookies) |
 | [0500-keyboard-row](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0500-keyboard-row) |
@@ -311,6 +312,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0124-binary-tree-maximum-path-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0300-longest-increasing-subsequence](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0392-is-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1137-n-th-tribonacci-number) |
 ## Greedy
 |  |
@@ -552,4 +554,12 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
