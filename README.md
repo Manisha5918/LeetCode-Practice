@@ -30,6 +30,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0162-find-peak-element) |
@@ -121,6 +122,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0139-word-break](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0202-happy-number) |
@@ -199,6 +201,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0049-group-anagrams](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0139-word-break) |
 | [0165-compare-version-numbers](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0165-compare-version-numbers) |
 | [0168-excel-sheet-column-title](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0171-excel-sheet-column-number) |
@@ -310,6 +313,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0118-pascals-triangle](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0139-word-break) |
 | [0300-longest-increasing-subsequence](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0416-partition-equal-subset-sum) |
@@ -357,11 +361,13 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0139-word-break) |
 | [1137-n-th-tribonacci-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1137-n-th-tribonacci-number) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0139-word-break) |
 | [0212-word-search-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0212-word-search-ii) |
 ## Sliding Window
 |  |
@@ -487,6 +493,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 ## Brute-Force Search
 |  |
 | ------- |
+| [0139-word-break](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0139-word-break) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 ## Bracket Sequences
 |  |
