@@ -51,6 +51,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0442-find-all-duplicates-in-an-array](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0455-assign-cookies) |
 | [0500-keyboard-row](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0500-keyboard-row) |
+| [0523-continuous-subarray-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0523-continuous-subarray-sum) |
 | [0561-array-partition](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0643-maximum-average-subarray-i) |
@@ -111,6 +112,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0367-valid-perfect-square](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0507-perfect-number) |
+| [0523-continuous-subarray-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0523-continuous-subarray-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -139,6 +141,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0442-find-all-duplicates-in-an-array](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0451-sort-characters-by-frequency) |
 | [0500-keyboard-row](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0500-keyboard-row) |
+| [0523-continuous-subarray-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0523-continuous-subarray-sum) |
 | [0771-jewels-and-stones](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0771-jewels-and-stones) |
 | [0929-unique-email-addresses](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0929-unique-email-addresses) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
@@ -390,6 +393,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0209-minimum-size-subarray-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0303-range-sum-query-immutable) |
+| [0523-continuous-subarray-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0523-continuous-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0724-find-pivot-index) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 ## Linked List
@@ -548,6 +552,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
+| [0523-continuous-subarray-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0523-continuous-subarray-sum) |
 ## DP on Trees
 |  |
 | ------- |
