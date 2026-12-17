@@ -1,30 +1,28 @@
+
 import java.util.*;
+
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
 
-        List <Integer> subset=new ArrayList<>();
+        List<List<Integer>> res = new ArrayList<>();
+        List<Integer> subset = new ArrayList<>();
 
-        List<List <Integer>> result=new ArrayList<>();
+        dfs(0, nums, subset, res);
 
-        recur(0,subset,nums,result);
-
-        return result;
-        
+        return res;
     }
-        public void recur(int i,List<Integer> subset, int[] nums,  List<List <Integer>> result){
 
-            result.add(new ArrayList<>(subset));
-    
-            for(int j=i;j<nums.length;j++){
-                subset.add(nums[j]);
+    public void dfs(int i, int[] nums, List<Integer> subset,
+                    List<List<Integer>> res) {
 
-                 recur(j+1,subset,nums,result);
-                 subset.remove(subset.size()-1);
-
-            }
-
-
+        if (i >= nums.length) {
+            res.add(new ArrayList<>(subset));
+            return;
         }
 
-        
+        subset.add(nums[i]);
+        dfs(i + 1, nums, subset, res);
+        subset.remove(subset.size() - 1);
+        dfs(i + 1, nums, subset, res);
     }
+}
