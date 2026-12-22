@@ -61,6 +61,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0860-lemonade-change](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0881-boats-to-save-people) |
+| [0890-find-and-replace-pattern](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0890-find-and-replace-pattern) |
 | [0905-sort-array-by-parity](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0905-sort-array-by-parity) |
 | [0909-snakes-and-ladders](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0909-snakes-and-ladders) |
 | [0929-unique-email-addresses](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0929-unique-email-addresses) |
@@ -149,6 +150,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0523-continuous-subarray-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0523-continuous-subarray-sum) |
 | [0767-reorganize-string](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0771-jewels-and-stones) |
+| [0890-find-and-replace-pattern](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0890-find-and-replace-pattern) |
 | [0929-unique-email-addresses](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1002-find-common-characters) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
@@ -235,6 +237,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0771-jewels-and-stones](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0771-jewels-and-stones) |
 | [0784-letter-case-permutation](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0784-letter-case-permutation) |
 | [0844-backspace-string-compare](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0844-backspace-string-compare) |
+| [0890-find-and-replace-pattern](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0890-find-and-replace-pattern) |
 | [0929-unique-email-addresses](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1002-find-common-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1189-maximum-number-of-balloons) |
