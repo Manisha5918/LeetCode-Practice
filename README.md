@@ -290,6 +290,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0977-squares-of-a-sorted-array](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1768-merge-strings-alternately) |
 | [2105-watering-plants-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2105-watering-plants-ii) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2938-separate-black-and-white-balls](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2938-separate-black-and-white-balls) |
 ## Binary Search
 |  |
@@ -387,6 +388,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0445-add-two-numbers-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0445-add-two-numbers-ii) |
 | [0844-backspace-string-compare](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0844-backspace-string-compare) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2390-removing-stars-from-a-string) |
 ## Memoization
 |  |
@@ -440,6 +442,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0445-add-two-numbers-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0445-add-two-numbers-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0876-middle-of-the-linked-list) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
