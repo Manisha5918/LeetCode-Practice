@@ -159,6 +159,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2103-rings-and-rods](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2103-rings-and-rods) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -247,6 +248,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [2103-rings-and-rods](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2103-rings-and-rods) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2390-removing-stars-from-a-string](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2390-removing-stars-from-a-string) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2938-separate-black-and-white-balls](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2938-separate-black-and-white-balls) |
 ## Heap (Priority Queue)
 |  |
@@ -406,6 +408,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0424-longest-repeating-character-replacement](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 ## Monotonic Stack
 |  |
 | ------- |
