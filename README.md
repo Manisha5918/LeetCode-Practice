@@ -116,6 +116,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0326-power-of-three](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0415-add-strings) |
+| [0445-add-two-numbers-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0445-add-two-numbers-ii) |
 | [0507-perfect-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0507-perfect-number) |
 | [0523-continuous-subarray-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0523-continuous-subarray-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1137-n-th-tribonacci-number) |
@@ -381,6 +382,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0145-binary-tree-postorder-traversal](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0234-palindrome-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0445-add-two-numbers-ii) |
 | [0844-backspace-string-compare](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0844-backspace-string-compare) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2390-removing-stars-from-a-string](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2390-removing-stars-from-a-string) |
@@ -432,6 +434,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0203-remove-linked-list-elements](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0234-palindrome-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0445-add-two-numbers-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0876-middle-of-the-linked-list) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 ## Recursion
