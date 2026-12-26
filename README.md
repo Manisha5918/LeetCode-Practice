@@ -40,6 +40,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0212-word-search-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0217-contains-duplicate) |
+| [0221-maximal-square](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0268-missing-number) |
@@ -329,6 +330,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0212-word-search-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0212-word-search-ii) |
+| [0221-maximal-square](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0221-maximal-square) |
 | [0289-game-of-life](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0289-game-of-life) |
 | [0867-transpose-matrix](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0867-transpose-matrix) |
 | [0909-snakes-and-ladders](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0909-snakes-and-ladders) |
@@ -346,6 +348,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0139-word-break](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0139-word-break) |
+| [0221-maximal-square](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0416-partition-equal-subset-sum) |
