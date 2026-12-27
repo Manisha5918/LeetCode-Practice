@@ -245,6 +245,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0929-unique-email-addresses](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1002-find-common-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1189-maximum-number-of-balloons) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2103-rings-and-rods](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2103-rings-and-rods) |
@@ -392,6 +393,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0234-palindrome-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0445-add-two-numbers-ii) |
 | [0844-backspace-string-compare](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0844-backspace-string-compare) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2390-removing-stars-from-a-string) |
