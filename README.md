@@ -153,6 +153,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0523-continuous-subarray-sum](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0523-continuous-subarray-sum) |
 | [0767-reorganize-string](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0771-jewels-and-stones) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0890-find-and-replace-pattern](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0890-find-and-replace-pattern) |
 | [0929-unique-email-addresses](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1002-find-common-characters) |
@@ -483,6 +484,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0226-invert-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0404-sum-of-left-leaves) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1382-balance-a-binary-search-tree) |
 ## Depth-First Search
 |  |
@@ -499,6 +501,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0226-invert-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0404-sum-of-left-leaves) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1382-balance-a-binary-search-tree) |
 ## Binary Tree
 |  |
@@ -517,6 +520,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0226-invert-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0404-sum-of-left-leaves) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1382-balance-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
@@ -527,6 +531,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0404-sum-of-left-leaves) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0909-snakes-and-ladders](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0909-snakes-and-ladders) |
 ## Backtracking
 |  |
