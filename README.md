@@ -75,6 +75,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1539-kth-missing-positive-number](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1539-kth-missing-positive-number) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1706-where-will-the-ball-fall](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1706-where-will-the-ball-fall) |
 | [1929-concatenation-of-array](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1929-concatenation-of-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2078-two-furthest-houses-with-different-colors) |
@@ -91,6 +92,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0867-transpose-matrix](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0867-transpose-matrix) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1706-where-will-the-ball-fall](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1706-where-will-the-ball-fall) |
 | [1929-concatenation-of-array](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1929-concatenation-of-array) |
 | [2079-watering-plants](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2079-watering-plants) |
 | [2105-watering-plants-ii](https://github.com/Manisha5918/LeetCode-Practice/tree/master/2105-watering-plants-ii) |
@@ -336,6 +338,7 @@ The goal of this repository is to improve my problem-solving skills, strengthen 
 | [0289-game-of-life](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0289-game-of-life) |
 | [0867-transpose-matrix](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0867-transpose-matrix) |
 | [0909-snakes-and-ladders](https://github.com/Manisha5918/LeetCode-Practice/tree/master/0909-snakes-and-ladders) |
+| [1706-where-will-the-ball-fall](https://github.com/Manisha5918/LeetCode-Practice/tree/master/1706-where-will-the-ball-fall) |
 ## Dynamic Programming
 |  |
 | ------- |
